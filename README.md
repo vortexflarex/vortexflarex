@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Binny 👋
 
-<!--
-**vortexflarex/vortexflarex** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build practical web applications and mobile tools, with a focus on usable interfaces and useful features.
 
-Here are some ideas to get you started:
+## Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Project | What it does |
+| --- | --- |
+| [TrueCarSize](https://truecarsize.org) | Free visual comparisons of vehicle dimensions. Source is private. |
+| Prism Keyboard | A customizable iOS keyboard and companion app with themes, predictions, emoji and portable backups. Public source release in preparation. |
+| [Aquarium Atlas](https://steves-aquarium-atlas.vortex-iq.chatgpt.site) | Interactive aquarium inspiration with scroll-driven underwater scenes. Source is private. |
+
+I maintain my projects and work on improvements, testing and bug fixes.
